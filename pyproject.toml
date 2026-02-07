@@ -1,5 +1,5 @@
 [project]
-name = "mcp-obsidian"
+name = "iflow-mcp_markuspfundstein-mcp-obsidian"
 version = "0.2.1"
 description = "MCP server to work with Obsidian via the remote REST plugin"
 readme = "README.md"
@@ -10,8 +10,8 @@ dependencies = [
  "requests>=2.32.3",
 ]
 [[project.authors]]
-name = "Markus Pfundstein"
-email = "markus@life-electronic.nl"
+name = "IFLOW"
+email = "iflow@alibaba-inc.com"
 
 [build-system]
 requires = [ "hatchling",]
@@ -24,3 +24,6 @@ dev = [
 
 [project.scripts]
 mcp-obsidian = "mcp_obsidian:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_obsidian"]
